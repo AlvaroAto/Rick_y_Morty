@@ -1,64 +1,73 @@
 import styled from "styled-components";
 
 const FormDiv = styled.div`
-    min-height:100vh;        
-    display:flex;
+    min-height: 100vh;
+    display: flex;
     justify-content: center;
-    flex-direction:column;
-    align-items:center;
-    width:100%;
-    h1{
-        text-align:center;
-        font-family:GetSchwifty-Regular;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 24px 16px;
+    box-sizing: border-box;
+
+    h1 {
+        text-align: center;
+        font-family: GetSchwifty-Regular;
     }
-    form{
-        display:flex;
+
+    .contact-card {
+        max-width: 560px;
+        width: 100%;
+        background-color: rgba(0, 104, 107, 0.92);
+        border: 3px solid #A6F1FE;
+        border-radius: 12px;
+        padding: 28px 24px;
+        color: #efefef;
+        text-align: center;
+        box-sizing: border-box;
+
+        p {
+            font-family: PatrickHand-Regular, sans-serif;
+            font-size: 1.15rem;
+            line-height: 1.55;
+            margin: 0 0 16px;
+        }
+    }
+
+    .contact-actions {
+        display: flex;
+        flex-wrap: wrap;
         justify-content: center;
-        flex-direction:column;
-        align-items:center;
-        width:100%;
-        span{
-            font-family:PatrickHandSC-Regular;
-            font-weight:bold;
-            letter-spacing:1px;
-            background-color:#00686B;
-            padding: 5px 20px;
-            border-radius:8px;
-            border:solid 1px #A6F1FE;
-            cursor:pointer;            
-            color:#efefef;
-            transition: all .4s;
-            &:hover{
-                background-color:#A6F1FE;
-                border:solid 5px #00686B;
-                padding: 1px 15px;
-                color:#00686B;
-            }
+        gap: 12px;
+        margin-top: 20px;
+    }
+
+    .contact-btn {
+        display: inline-block;
+        font-family: PatrickHandSC-Regular, sans-serif;
+        font-weight: bold;
+        font-size: 1.05rem;
+        letter-spacing: 1px;
+        background-color: #A6F1FE;
+        color: #00474a;
+        padding: 8px 22px;
+        border-radius: 8px;
+        border: 2px solid #A6F1FE;
+        cursor: pointer;
+        transition: all 0.25s ease;
+
+        &:hover {
+            background-color: #00474a;
+            color: #A6F1FE;
         }
-        label{
-            font-family:PatrickHand-Regular;
-            font-weight:bold;
-            letter-spacing:1px;
-            background-color:#00686B;
-            padding: 5px 20px;            
-            border:solid 3px #A6F1FE;
-            border-radius:8px;
-            cursor:pointer;            
-            color:#A6F1FE;
-            transition: all .4s;            
-        }
-        input,textarea{
-            font-family:PatrickHand-Regular;
-            font-weight:bold;
-            letter-spacing:1px;
-            background-color:#00686B;
-            padding: 5px 20px;        
-            border:solid 3px #A6F1FE;
-            border-radius:8px;        
-            color:#efefef;
-            transition: all .4s; 
-            ::placeholder{
-                color:#efefef;
+
+        &.secondary {
+            background-color: transparent;
+            color: #efefef;
+
+            &:hover {
+                background-color: #A6F1FE;
+                color: #00474a;
             }
         }
     }
