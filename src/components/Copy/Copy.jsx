@@ -1,12 +1,15 @@
 import React from "react";
 
-// styled-compnents
+// styled-components
 import Footer2Container from "./Copy-style";
 
-const Footer2 =()=>{
-  return(
+const Footer2 = () => {
+  return (
     <Footer2Container>
-        <small>Rick and morty 2022 © Todos los derechos reservados. Alvaro</small>
+      <small>
+        Proyecto educativo / fan no oficial · Alvaro. Rick and Morty © Adult Swim
+        / Warner Bros. Discovery.
+      </small>
     </Footer2Container>
   );
 };
